@@ -1,0 +1,4 @@
+## Instalación - Setup
+El paquete de instalación se implementará más adelante. De momento, se puede compilar y probar su funcionamiento abriendo la carpeta del proyecto con un programa como Visual Studio o un programa gratuito como SharpDevelop ([*fuente*](http://www.icsharpcode.net/opensource/sd/download/Default.aspx)). Después de abrilo habrá que compilarlo y ejecutarlo (creandose en ese momento ```ImageToSpeech.exe``` dentro de la carpeta ```bin```/```debug``` que se crearán automáticamente).
+
+>_The installation package will be implemented later. By the moment, the program can be compiled and tested by opening the project folder with a program like Visual Studio or a free one like SharpDevelop ([* source *] (http://www.icsharpcode.net/opensource/sd/download/Default.aspx)). After, you will have to compile and execute it (creating ```ImageToSpeech.exe``` in the ```bin```/```debug``` folder which are going to be created automatically._
